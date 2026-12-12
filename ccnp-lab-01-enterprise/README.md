@@ -4,6 +4,10 @@ This is my 20-node enterprise network I built in Cisco Modeling Labs 2.10. It fe
 
 Every design requirement below has been verified with show output and six failure tests. The full write-up, with all screenshots, is in the [report PDF](CCNP-Lab-01-Enterprise-v1.0.pdf). Although I do recommend looking at the report (it is quite thorough and I spent a ton of time on it), this page summarizes it to the best of my ability.
 
+Feel free to reach out if you have any questions/comments!
+
+Samuel J. Smith · December, 2026 · CCNP Enterprise · [Credly](https://www.credly.com/users/samueljacobsmith/badges/credly)
+
 ![Lab topology](topology/topology.jpg)
 
 ## Design requirements and how each is met
