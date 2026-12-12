@@ -1,0 +1,4 @@
+testuser Cleartext-Password := "testpassword"
+    Service-Type = NAS-Prompt-User,
+    Cisco-AVPair = "shell:priv-lvl=15"
+$enab15$ Cleartext-Password := "testpassword"

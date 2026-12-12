@@ -1,0 +1,214 @@
+Building configuration...
+
+Current configuration : 4980 bytes
+!
+! Last configuration change at 16:31:39 UTC Sat Dec 12 2026
+!
+version 15.9
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R20
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no logging console
+!
+aaa new-model
+!
+!
+aaa authentication login default none
+aaa authentication login AAA_LOCAL local
+!
+!
+!
+!
+!
+aaa session-id common
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip cef
+ipv6 unicast-routing
+ipv6 cef
+!
+multilink bundle-name authenticated
+!
+!
+!
+!
+username sjs privilege 15 secret 9 $9$mKWpFc3eDfmBnf$YWfJFwKcM3DZcNOC48L7pwkfDaPXiRIzo1IGv2FU1kQ
+!
+redundancy
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 10.0.0.20 255.255.255.255
+ ipv6 address 2001:DB8:FFFF::20/128
+!
+interface Loopback1
+ ip address 198.51.100.1 255.255.255.128
+ ipv6 address 2001:DB8:198:51::1/64
+!
+interface Loopback2
+ ip address 198.51.100.129 255.255.255.128
+!
+interface Loopback3
+ ip address 203.0.113.1 255.255.255.128
+!
+interface Loopback4
+ ip address 203.0.113.129 255.255.255.128
+!
+interface Loopback5
+ ip address 8.8.8.8 255.255.255.255
+ ipv6 address 2001:4860:4860::8888/128
+!
+interface GigabitEthernet0/0
+ ip address 192.168.13.20 255.255.255.0
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FD00:13::20/64
+ ipv6 enable
+!
+interface GigabitEthernet0/1
+ ip address 192.168.14.20 255.255.255.0
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FD00:14::20/64
+ ipv6 enable
+!
+interface GigabitEthernet0/2
+ no ip address
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/3
+ no ip address
+ duplex auto
+ speed auto
+ media-type rj45
+!
+router bgp 64520
+ bgp router-id 10.0.0.20
+ bgp log-neighbor-changes
+ no bgp default ipv4-unicast
+ neighbor 192.168.13.13 remote-as 65100
+ neighbor 192.168.13.13 ttl-security hops 1
+ neighbor 192.168.13.13 password EBGP_PASS
+ neighbor 192.168.14.14 remote-as 65100
+ neighbor 192.168.14.14 ttl-security hops 1
+ neighbor 192.168.14.14 password EBGP_PASS
+ neighbor FD00:13::13 remote-as 65100
+ neighbor FD00:13::13 ttl-security hops 1
+ neighbor FD00:13::13 password EBGP_PASS
+ neighbor FD00:14::14 remote-as 65100
+ neighbor FD00:14::14 ttl-security hops 1
+ neighbor FD00:14::14 password EBGP_PASS
+ !
+ address-family ipv4
+  network 0.0.0.0
+  network 198.51.100.0 mask 255.255.255.128
+  network 198.51.100.128 mask 255.255.255.128
+  network 203.0.113.0 mask 255.255.255.128
+  network 203.0.113.128 mask 255.255.255.128
+  neighbor 192.168.13.13 activate
+  neighbor 192.168.14.14 activate
+ exit-address-family
+ !
+ address-family ipv6
+  network ::/0
+  network 2001:DB8:198:51::/64
+  neighbor FD00:13::13 activate
+  neighbor FD00:14::14 activate
+ exit-address-family
+!
+ip forward-protocol nd
+!
+!
+no ip http server
+no ip http secure-server
+ip route 0.0.0.0 0.0.0.0 Null0 name ISP_DEFAULT
+!
+ipv6 route ::/0 Null0 name ISP_DEFAULT
+ipv6 ioam timestamp
+!
+!
+!
+!
+!
+control-plane
+!
+banner exec ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+banner incoming ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+banner login ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+!
+line con 0
+ exec-timeout 0 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ exec-timeout 0 0
+ login authentication AAA_LOCAL
+ transport input ssh
+!
+no scheduler allocate
+!
+end

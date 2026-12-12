@@ -1,0 +1,5925 @@
+annotations:
+  - border_color: '#D6C124BF'
+    border_radius: 3
+    border_style: ''
+    color: '#ECD74B29'
+    rotation: 0
+    thickness: 2
+    type: rectangle
+    x1: -461.0673017227002
+    y1: -124.20726628384438
+    x2: 440.0
+    y2: 564.2072662838443
+    z_index: 0
+  - border_color: '#72CE44C2'
+    border_radius: 3
+    border_style: ''
+    color: '#7CCF841C'
+    rotation: 0
+    thickness: 2
+    type: rectangle
+    x1: -461.0673017227002
+    y1: -464.7963614599366
+    x2: 440.0
+    y2: 320.1982291363202
+    z_index: 0
+  - border_color: '#327EDBBD'
+    border_radius: 3
+    border_style: ''
+    color: '#588DB629'
+    rotation: 0
+    thickness: 2
+    type: rectangle
+    x1: 0.0
+    y1: -619.1460312174613
+    x2: 320.0
+    y2: 677.4664191416998
+    z_index: 0
+  - border_color: '#AD3F3FC7'
+    border_radius: 3
+    border_style: ''
+    color: '#C05D5D3D'
+    rotation: 0
+    thickness: 2
+    type: rectangle
+    x1: 0.0
+    y1: 80.0
+    x2: 320.0
+    y2: 360.0
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#85DB78'
+    rotation: 0
+    text_bold: true
+    text_content: Edge
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -451.81614410826387
+    y1: -454.71095124122473
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#4FEAEC'
+    rotation: 0
+    text_bold: true
+    text_content: R-Site Gateway
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 173.11593888139035
+    y1: 10.279290214388073
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#EE3585'
+    rotation: 0
+    text_bold: true
+    text_content: Datacenter
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 210.78254566724428
+    y1: 92.06744481386568
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#FFF23A'
+    rotation: 0
+    text_bold: true
+    text_content: Access + Dist/Core
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -214.20224505039977
+    y1: 386.89167508610467
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#E6D242'
+    rotation: 0
+    text_bold: false
+    text_content: EIGRP "SJS" AS 100
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -203.3484978654178
+    y1: 406.7552113154377
+    z_index: 2
+  - border_color: '#B34A19ED'
+    border_radius: 8
+    border_style: ''
+    color: '#B34A194A'
+    rotation: 90
+    thickness: 1
+    type: rectangle
+    x1: -40.86960075316034
+    y1: -517.539308199561
+    x2: 239.3636383227015
+    y2: 87.63180294005537
+    z_index: 3
+  - border_color: '#7679E4'
+    border_radius: 8
+    border_style: ''
+    color: '#353AE22B'
+    rotation: 90
+    thickness: 1
+    type: rectangle
+    x1: 119.49662210581744
+    y1: -517.7443486816203
+    x2: 239.49187574862322
+    y2: 87.91364647825242
+    z_index: 3
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#D3BBAF'
+    rotation: 0
+    text_bold: true
+    text_content: BRANCH A
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 17.46502342712313
+    y1: -342.9351385056289
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#C3C4ECE8'
+    rotation: 0
+    text_bold: true
+    text_content: EXT. NET B
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 240.0049449423912
+    y1: -343.612884972871
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#C7A5EE'
+    rotation: 0
+    text_bold: false
+    text_content: (BGP 64520)
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -271.91827754678764
+    y1: -611.1790337386163
+    z_index: 2
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#97D5A3'
+    rotation: 0
+    text_bold: false
+    text_content: BGP 65100
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -451.81614410826387
+    y1: -433.27717330351174
+    z_index: 2
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#E4A0FF'
+    rotation: 0
+    text_bold: true
+    text_content: ISP
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -309.1047329778405
+    y1: -611.7409205467302
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#FFFFFF'
+    rotation: 0
+    text_bold: false
+    text_content: WAN
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 190.7414200161607
+    y1: -233.60957656633732
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#EBE1A2'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN 10
+    text_font: monospace
+    text_italic: false
+    text_size: 13
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -329.81612690014526
+    y1: 254.09880079890846
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#56DADF'
+    rotation: 0
+    text_bold: false
+    text_content: DMVPN Phase 3/IPsec/FVRF
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 93.89359832399165
+    y1: 31.256660110635323
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 10.1.3.0/24
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -283.76371447236227
+    y1: 164.36103264252094
+    z_index: 9
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 10.2.4.0/24
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -285.0168492677425
+    y1: -68.14953226623132
+    z_index: 9
+  - border_color: '#D8F35F'
+    border_style: ''
+    color: '#E2E74B'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: 78.85014588911267
+    y1: -393.92433160517834
+    x2: 153.12432342875013
+    y2: -230.89111272520051
+    z_index: 10
+  - border_color: '#D8F35F'
+    border_style: ''
+    color: '#E2E74B'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: 156.27857856715525
+    y1: -50.439520929912845
+    x2: 156.27857856715525
+    y2: -210.43952092991282
+    z_index: 10
+  - border_color: '#D8F35F'
+    border_style: ''
+    color: '#E2E74B'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: 163.8902616847102
+    y1: -50.60552494321453
+    x2: 163.8902616847102
+    y2: -210.6055249432145
+    z_index: 10
+  - border_color: '#D8F35F'
+    border_style: ''
+    color: '#E2E74B'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: 237.2666874952839
+    y1: -402.2326403917979
+    x2: 159.58725540666393
+    y2: -233.02184951344043
+    z_index: 10
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.7.15
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 186.3534460368188
+    y1: 206.86833838271738
+    z_index: 9
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.7.66
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 173.89684591761986
+    y1: 364.5945954113141
+    z_index: 9
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 192.168.7.177
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 27.35682078323198
+    y1: 404.3103249195399
+    z_index: 9
+  - border_color: '#EBE1A2'
+    border_radius: 18
+    border_style: ''
+    color: '#FFFFFF14'
+    rotation: 0
+    thickness: 1
+    type: rectangle
+    x1: -421.0673017227002
+    y1: 115.79273371615562
+    x2: 81.45732013223767
+    y2: 293.5087593392881
+    z_index: 11
+  - border_color: '#D8F35F'
+    border_style: ''
+    color: '#E2E74B'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: 240.0566098863995
+    y1: -390.20810019993723
+    x2: 162.37717779777955
+    y2: -220.9973093215798
+    z_index: 10
+  - border_color: '#D8F35F'
+    border_style: ''
+    color: '#E2E74B'
+    line_end: null
+    line_start: null
+    thickness: 1
+    type: line
+    x1: 83.89759175281277
+    y1: -400.44206909540105
+    x2: 158.17176929245028
+    y2: -237.40885021542323
+    z_index: 10
+  - border_color: '#E4A0FFC4'
+    border_radius: 90
+    border_style: ''
+    color: '#E4A0FF2E'
+    rotation: 0
+    thickness: 2
+    type: rectangle
+    x1: -360.0
+    y1: -623.9537165306367
+    x2: 231.0239813115005
+    y2: 140.09343678532224
+    z_index: 0
+  - border_color: '#FFFFFF82'
+    border_radius: 90
+    border_style: ''
+    color: '#FFFCFB12'
+    rotation: 0
+    thickness: 1
+    type: rectangle
+    x1: 78.10761511917462
+    y1: -303.76481958347983
+    x2: 164.31033982602452
+    y2: 155.76197305489353
+    z_index: 0
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: 10.13.0.12/30
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -294.24472237415875
+    y1: -372.7446440111455
+    z_index: 9
+  - border_color: '#EC353500'
+    border_style: ''
+    color: '#C3C4ECE8'
+    rotation: 0
+    text_bold: false
+    text_content: (OSPFv2 200)
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 224.498589886537
+    y1: -326.5799469997004
+    z_index: 10
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#D3BBAF'
+    rotation: 0
+    text_bold: false
+    text_content: (EIGRP 100)
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 12.753169179204768
+    y1: -327.74816819573556
+    z_index: 1
+  - border_color: '#EC353500'
+    border_style: ''
+    color: '#C3C4ECE8'
+    rotation: 0
+    text_bold: false
+    text_content: (OSPFv3 300)
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 224.78469096159426
+    y1: -311.52842196536955
+    z_index: 10
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 5587 bytes
+          !
+          ! Last configuration change at 16:30:38 UTC Sat Dec 12 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname SW1
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          username sjs privilege 15 secret 5 $1$i9LK$BZLL.Kp71IM6C.U5ElxlC0
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain-name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.1 255.255.255.255
+           ipv6 address FD00::1/128
+           ipv6 enable
+          !
+          interface GigabitEthernet0/0
+           description TO R3
+           no switchport
+           ip address 10.1.3.1 255.255.255.0
+           no negotiation auto
+           ipv6 address FE80::1 link-local
+           ipv6 enable
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/1
+           description TO R4
+           no switchport
+           ip address 10.1.4.1 255.255.255.0
+           delay 4
+           no negotiation auto
+           ipv6 address FE80::1 link-local
+           ipv6 enable
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/2
+           switchport access vlan 10
+           switchport mode access
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           switchport trunk allowed vlan 11-13
+           switchport trunk encapsulation dot1q
+           switchport mode trunk
+           negotiation auto
+          !
+          interface Vlan1
+           no ip address
+           shutdown
+          !
+          interface Vlan10
+           description MGMT SVI
+           ip address 192.168.1.1 255.255.255.192
+           ip helper-address 192.168.7.15
+           ipv6 address 2001:DB8:ACAD:1010::1/64
+           ipv6 enable
+          !
+          interface Vlan11
+           ip address 192.168.1.65 255.255.255.192
+           ipv6 address 2001:DB8:ACAD:1011::1/64
+           ipv6 enable
+          !
+          interface Vlan12
+           ip address 192.168.1.129 255.255.255.192
+           ipv6 address 2001:DB8:ACAD:1012::1/64
+           ipv6 enable
+          !
+          interface Vlan13
+           ip address 192.168.1.193 255.255.255.192
+           ipv6 address 2001:DB8:ACAD:1013::1/64
+           ipv6 enable
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface default
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/0
+             summary-address 192.168.1.0 255.255.255.0
+             no passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             summary-address 192.168.1.0 255.255.255.0
+             no passive-interface
+            exit-af-interface
+            !
+            topology base
+             variance 2
+            exit-af-topology
+            network 10.0.0.1 0.0.0.0
+            network 10.1.3.1 0.0.0.0
+            network 10.1.4.1 0.0.0.0
+            network 192.168.1.0
+            eigrp router-id 10.0.0.1
+            eigrp stub connected summary
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface default
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/0
+             no passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             no passive-interface
+            exit-af-interface
+            !
+            topology base
+             variance 2
+            exit-af-topology
+            eigrp router-id 10.0.0.1
+            eigrp stub connected summary
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: SW1
+    node_definition: iosvl2
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -381
+    y: 156
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 5562 bytes
+          !
+          ! Last configuration change at 16:31:00 UTC Sat Dec 12 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname SW2
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          username sjs privilege 15 secret 5 $1$R1I9$b2cYEEGFTCHsuPTf4HJEP.
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain-name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.2 255.255.255.255
+           ipv6 address FE80::2 link-local
+           ipv6 address FD00::2/128
+          !
+          interface GigabitEthernet0/0
+           description to R4
+           no switchport
+           ip address 10.2.4.2 255.255.255.0
+           delay 7
+           negotiation auto
+           ipv6 address FE80::2 link-local
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/1
+           description to R3
+           no switchport
+           ip address 10.2.3.2 255.255.255.0
+           negotiation auto
+           ipv6 address FE80::2 link-local
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/2
+           switchport trunk allowed vlan 10-13
+           switchport trunk encapsulation dot1q
+           switchport mode trunk
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan1
+           no ip address
+           shutdown
+          !
+          interface Vlan10
+           ip address 192.168.2.1 255.255.255.192
+           ipv6 address FE80::2 link-local
+           ipv6 address 2001:DB8:ACAD:2010::1/64
+          !
+          interface Vlan11
+           ip address 192.168.2.65 255.255.255.192
+           ipv6 address FE80::2 link-local
+           ipv6 address 2001:DB8:ACAD:2011::1/64
+           ipv6 enable
+          !
+          interface Vlan12
+           ip address 192.168.2.129 255.255.255.192
+           ipv6 address FE80::2 link-local
+           ipv6 address 2001:DB8:ACAD:2012::1/64
+          !
+          interface Vlan13
+           ip address 192.168.2.193 255.255.255.192
+           ipv6 address FE80::2 link-local
+           ipv6 address 2001:DB8:ACAD:2013::1/64
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface default
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/0
+             summary-address 192.168.2.0 255.255.255.0
+             no passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             summary-address 192.168.2.0 255.255.255.0
+             no passive-interface
+            exit-af-interface
+            !
+            topology base
+             variance 3
+            exit-af-topology
+            network 10.0.0.2 0.0.0.0
+            network 10.2.3.2 0.0.0.0
+            network 10.2.4.2 0.0.0.0
+            network 192.168.2.0
+            eigrp router-id 10.0.0.2
+            eigrp stub connected summary
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface default
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/0
+             no passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             no passive-interface
+            exit-af-interface
+            !
+            topology base
+             variance 2
+            exit-af-topology
+            eigrp router-id 10.0.0.2
+            eigrp stub connected summary
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: SW2
+    node_definition: iosvl2
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -381
+    y: -44
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+
+          Current configuration : 6013 bytes
+          !
+          ! Last configuration change at 16:14:06 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime localtime show-timezone
+          no service password-encryption
+          !
+          hostname R3
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authentication enable default group AAA_RADIUS_SERVERS enable
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          domain sjsccnp.net
+          !
+          !
+          key chain KC_BFD_AUTH
+           key 1
+            key-string BFD_SECRET123
+          !
+          !
+          username sjs privilege 15 secret 9 $9$AnPgE5CX03ISDv$QDhxpyoHDnKlnXzhbDtcqyQyghQzXy4DREIDDfLJ2wY
+          !
+          redundancy
+          bfd-template single-hop BFD_TO_CORE
+           interval min-tx 500 min-rx 500 multiplier 3
+           authentication sha-1 keychain KC_BFD_AUTH
+           echo
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.3 255.255.255.255
+           ipv6 address FD00::3/128
+          !
+          interface GigabitEthernet0/0
+           ip address 10.1.3.3 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::3 link-local
+           ipv6 enable
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/1
+           ip address 10.2.3.3 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::3 link-local
+           ipv6 enable
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/2
+           ip address 10.4.3.3 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::3 link-local
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/3
+           ip address 10.5.3.3 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::3 link-local
+          !
+          interface GigabitEthernet0/4
+           ip address 10.3.8.3 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::3 link-local
+          !
+          interface GigabitEthernet0/5
+           ip address 10.3.7.3 255.255.255.0
+           no ip redirects
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::3 link-local
+           no ipv6 redirects
+           bfd template BFD_TO_CORE
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface default
+             bfd
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/4
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/3
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/5
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            network 10.0.0.3 0.0.0.0
+            network 10.1.3.3 0.0.0.0
+            network 10.2.3.3 0.0.0.0
+            network 10.3.7.3 0.0.0.0
+            network 10.3.8.3 0.0.0.0
+            network 10.4.3.3 0.0.0.0
+            network 10.5.3.3 0.0.0.0
+            eigrp router-id 10.0.0.3
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface default
+             bfd
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/4
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/3
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/5
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            eigrp router-id 10.0.0.3
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip ssh version 2
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: R3
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -101
+    y: 156
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: GigabitEthernet0/4
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: GigabitEthernet0/5
+        mac_address: null
+        type: physical
+        slot: 5
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+
+          Current configuration : 5902 bytes
+          !
+          ! Last configuration change at 16:13:24 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime localtime show-timezone
+          no service password-encryption
+          !
+          hostname R4
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          key chain KC_BFD_AUTH
+           key 1
+            key-string BFD_SECRET123
+          !
+          !
+          username sjs privilege 15 secret 9 $9$8lsTZttktvadnf$8Ogpz2BegOK2cwNeGhhNCFmuejr6sGS9cIoqCGVsqm6
+          !
+          redundancy
+          bfd-template single-hop BFD_TO_CORE
+           interval min-tx 500 min-rx 500 multiplier 3
+           authentication sha-1 keychain KC_BFD_AUTH
+           echo
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.4 255.255.255.255
+           ipv6 address FD00::4/128
+          !
+          interface GigabitEthernet0/0
+           ip address 10.2.4.4 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::4 link-local
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/1
+           ip address 10.1.4.4 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::4 link-local
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/2
+           ip address 10.4.3.4 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::4 link-local
+           ipv6 nd ra suppress all
+          !
+          interface GigabitEthernet0/3
+           ip address 10.5.3.4 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::4 link-local
+          !
+          interface GigabitEthernet0/4
+           ip address 10.4.8.4 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::4 link-local
+          !
+          interface GigabitEthernet0/5
+           ip address 10.4.7.4 255.255.255.0
+           no ip redirects
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::4 link-local
+           no ipv6 redirects
+           bfd template BFD_TO_CORE
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface default
+             bfd
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/4
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/3
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/5
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            network 10.0.0.4 0.0.0.0
+            network 10.1.4.4 0.0.0.0
+            network 10.2.4.4 0.0.0.0
+            network 10.4.3.4 0.0.0.0
+            network 10.4.7.4 0.0.0.0
+            network 10.4.8.4 0.0.0.0
+            network 10.5.3.4 0.0.0.0
+            eigrp router-id 10.0.0.4
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface default
+             bfd
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/4
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/3
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/5
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            eigrp router-id 10.0.0.4
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip ssh version 2
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: R4
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -101
+    y: -44
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: GigabitEthernet0/4
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: GigabitEthernet0/5
+        mac_address: null
+        type: physical
+        slot: 5
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 6249 bytes
+          !
+          ! Last configuration change at 16:15:06 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R7
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          key chain KC_BFD_AUTH
+           key 1
+            key-string BFD_SECRET123
+          !
+          !
+          username sjs privilege 15 secret 9 $9$83s8Pb6L2t9eqf$0UkNbrusqP4L/94qgOpjMMjaev19klkRT0wt7ZaKO0Y
+          !
+          redundancy
+          bfd-template single-hop BFD_TO_CORE
+           interval min-tx 500 min-rx 500 multiplier 3
+           authentication sha-1 keychain KC_BFD_AUTH
+           echo
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.7 255.255.255.255
+           ipv6 address FD00::7/128
+          !
+          interface GigabitEthernet0/0
+           ip address 10.4.7.7 255.255.255.0
+           no ip redirects
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::7 link-local
+           no ipv6 redirects
+           bfd template BFD_TO_CORE
+          !
+          interface GigabitEthernet0/1
+           ip address 10.3.7.7 255.255.255.0
+           no ip redirects
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::7 link-local
+           no ipv6 redirects
+           bfd template BFD_TO_CORE
+          !
+          interface GigabitEthernet0/2
+           ip address 192.168.7.1 255.255.255.192
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::7 link-local
+           ipv6 address 2001:DB8:ACAD:15::7/64
+          !
+          interface GigabitEthernet0/3
+           ip address 192.168.7.65 255.255.255.192
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::7 link-local
+           ipv6 address 2001:DB8:ACAD:16::7/64
+          !
+          interface GigabitEthernet0/4
+           ip address 192.168.7.129 255.255.255.192
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::7 link-local
+           ipv6 address 2001:DB8:ACAD:17::7/64
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface default
+             bfd
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/0
+             summary-address 192.168.7.0 255.255.255.0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             summary-address 192.168.7.0 255.255.255.0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/2
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/3
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/4
+             passive-interface
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            network 10.0.0.7 0.0.0.0
+            network 10.3.7.7 0.0.0.0
+            network 10.4.7.7 0.0.0.0
+            network 192.168.7.0
+            eigrp router-id 10.0.0.7
+            eigrp stub connected summary
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface default
+             bfd
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/2
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/3
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/4
+             passive-interface
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/0
+             summary-address 2001:DB8:ACAD:14::/62
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             summary-address 2001:DB8:ACAD:14::/62
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            eigrp router-id 10.0.0.7
+            eigrp stub connected summary
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: R7
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 80
+    y: 160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: GigabitEthernet0/4
+        mac_address: null
+        type: physical
+        slot: 4
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 6476 bytes
+          !
+          ! Last configuration change at 16:29:07 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R8
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          vrf definition FVRF
+           rd 1:1
+           !
+           address-family ipv4
+           exit-address-family
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$47CBsM9n6AfUJf$7jXvbgmaOa2DlMFDuO7LElyIjBswF1baoknD3meI9ak
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          crypto ikev2 proposal IKEv2-PROP
+           encryption aes-cbc-256
+           integrity sha256
+           group 19
+          !
+          crypto ikev2 policy IKEv2-POL
+           match fvrf FVRF
+           proposal IKEv2-PROP
+          !
+          crypto ikev2 keyring IKEv2-KEY
+           peer dmvpn_node
+            address 0.0.0.0 0.0.0.0
+            pre-shared-key SJS@123
+           !
+          !
+          !
+          crypto ikev2 profile IKEv2-PROF
+           match fvrf FVRF
+           match identity remote address 0.0.0.0
+           authentication remote pre-share
+           authentication local pre-share
+           keyring local IKEv2-KEY
+          !
+          !
+          !
+          crypto ipsec transform-set IPSEC-TSET esp-gcm 256
+           mode transport
+          !
+          crypto ipsec profile IPSEC
+           set transform-set IPSEC-TSET
+           set ikev2-profile IKEv2-PROF
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.8 255.255.255.255
+           ipv6 address FD00::8/128
+          !
+          interface Tunnel3
+           description DMVPN WAN PHASE 3
+           ip address 10.8.19.8 255.255.255.0
+           no ip redirects
+           ip mtu 1400
+           ip nhrp authentication DMVPN
+           ip nhrp network-id 3
+           ip nhrp redirect
+           ip tcp adjust-mss 1360
+           tunnel source GigabitEthernet0/2
+           tunnel mode gre multipoint
+           tunnel key 3
+           tunnel vrf FVRF
+           tunnel protection ipsec profile IPSEC
+          !
+          interface GigabitEthernet0/0
+           ip address 10.3.8.8 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::8 link-local
+          !
+          interface GigabitEthernet0/1
+           ip address 10.4.8.8 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::8 link-local
+          !
+          interface GigabitEthernet0/2
+           description TO R19 (WAN UNDERLAY)
+           vrf forwarding FVRF
+           ip address 172.16.8.8 255.255.255.0
+           ip access-group LOCKDOWN_TUNNEL in
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface GigabitEthernet0/0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface Tunnel3
+             summary-address 0.0.0.0 0.0.0.0
+            exit-af-interface
+            !
+            topology base
+             summary-metric 0.0.0.0/0 distance 250
+            exit-af-topology
+            network 10.0.0.0
+            network 10.0.0.8 0.0.0.0
+            network 10.3.8.8 0.0.0.0
+            network 10.4.8.8 0.0.0.0
+            eigrp router-id 10.0.0.8
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface GigabitEthernet0/0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            af-interface GigabitEthernet0/1
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            eigrp router-id 10.0.0.8
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip route vrf FVRF 172.16.0.0 255.255.0.0 172.16.8.19 name TO_REMOTE_SITES
+          !
+          ip access-list extended LOCKDOWN_TUNNEL
+           permit udp 172.16.0.0 0.0.255.255 host 172.16.8.8 eq isakmp
+           permit udp 172.16.0.0 0.0.255.255 host 172.16.8.8 eq non500-isakmp
+           permit esp 172.16.0.0 0.0.255.255 host 172.16.8.8
+           permit icmp 172.16.0.0 0.0.255.255 host 172.16.8.8 echo
+           permit icmp 172.16.0.0 0.0.255.255 host 172.16.8.8 echo-reply
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          ipv6 prefix-list PL_DEFAULT_ONLY_V6 seq 5 permit ::/0
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: R8
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 160
+    y: -40
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 6329 bytes
+          !
+          ! Last configuration change at 16:30:31 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R9
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          vrf definition FVRF
+           rd 1:1
+           !
+           address-family ipv4
+           exit-address-family
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$r6Hl.h1NIPro7f$9NE1ibE6vmFb.WETEN8dxupysje.7iyRnvD3UucuMig
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          crypto ikev2 proposal IKEv2-PROP
+           encryption aes-cbc-256
+           integrity sha256
+           group 19
+          !
+          crypto ikev2 policy IKEv2-POL
+           match fvrf FVRF
+           proposal IKEv2-PROP
+          !
+          crypto ikev2 keyring IKEv2-KEY
+           peer dmvpn_node
+            address 0.0.0.0 0.0.0.0
+            pre-shared-key SJS@123
+           !
+          !
+          !
+          crypto ikev2 profile IKEv2-PROF
+           match fvrf FVRF
+           match identity remote address 0.0.0.0
+           authentication remote pre-share
+           authentication local pre-share
+           keyring local IKEv2-KEY
+          !
+          !
+          !
+          crypto ipsec transform-set IPSEC-TSET esp-gcm 256
+           mode transport
+          !
+          crypto ipsec profile IPSEC
+           set transform-set IPSEC-TSET
+           set ikev2-profile IKEv2-PROF
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.9 255.255.255.255
+           ipv6 address FD00::9/128
+          !
+          interface Tunnel3
+           ip address 10.8.19.9 255.255.255.0
+           no ip redirects
+           ip mtu 1400
+           ip nhrp authentication DMVPN
+           ip nhrp map 10.8.19.8 172.16.8.8
+           ip nhrp map multicast 172.16.8.8
+           ip nhrp network-id 3
+           ip nhrp nhs 10.8.19.8
+           ip tcp adjust-mss 1360
+           tunnel source GigabitEthernet0/0
+           tunnel mode gre multipoint
+           tunnel key 3
+           tunnel vrf FVRF
+           tunnel protection ipsec profile IPSEC
+          !
+          interface GigabitEthernet0/0
+           description TO R19 (WAN UNDERLAY)
+           vrf forwarding FVRF
+           ip address 172.16.9.9 255.255.255.0
+           ip access-group LOCKDOWN_TUNNEL in
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           ip address 10.9.10.9 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface Loopback0
+             passive-interface
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            network 0.0.0.0
+            eigrp router-id 10.0.0.9
+            eigrp stub connected summary leak-map RM_EIGRP_LEAK
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            topology base
+            exit-af-topology
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip route vrf FVRF 172.16.0.0 255.255.0.0 172.16.9.19 name TO_CORE
+          !
+          ip access-list extended LOCKDOWN_TUNNEL
+           permit udp 172.16.0.0 0.0.255.255 host 172.16.9.9 eq isakmp
+           permit udp 172.16.0.0 0.0.255.255 host 172.16.9.9 eq non500-isakmp
+           permit esp 172.16.0.0 0.0.255.255 host 172.16.9.9
+           permit icmp 172.16.0.0 0.0.255.255 host 172.16.9.9 echo
+           permit icmp 172.16.0.0 0.0.255.255 host 172.16.9.9 echo-reply
+          !
+          !
+          ip prefix-list PL_DEFAULT_ONLY seq 5 permit 0.0.0.0/0
+          !
+          ip prefix-list PL_R10_VLANS seq 5 permit 192.168.10.0/24 le 32
+          ip prefix-list PL_R10_VLANS seq 10 permit 10.0.0.10/32
+          ipv6 ioam timestamp
+          !
+          route-map RM_EIGRP_LEAK permit 10
+           description LEAK R10 VLANS OVER WAN TO R8
+           match ip address prefix-list PL_R10_VLANS
+           match interface Tunnel3
+          !
+          route-map RM_EIGRP_LEAK permit 20
+           description LEAK R8 DEFAULT OVER LAN TO R10
+           match ip address prefix-list PL_DEFAULT_ONLY
+           match interface GigabitEthernet0/1
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: R9
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 80
+    y: -400
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 4253 bytes
+          !
+          ! Last configuration change at 16:31:23 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R10
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$023l6hwdfU7W3f$H0/zQFsH7RUBsJ7uvRlO8m7ufXCLTEgk8CD/8vkISSw
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.10 255.255.255.255
+           ipv6 address FD00::10/128
+          !
+          interface Loopback1
+           ip address 192.168.10.1 255.255.255.128
+          !
+          interface Loopback2
+           ip address 192.168.10.129 255.255.255.128
+          !
+          interface GigabitEthernet0/0
+           ip address 10.9.10.10 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            topology base
+            exit-af-topology
+            network 0.0.0.0
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            topology base
+            exit-af-topology
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: R10
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 80
+    y: -560
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 6314 bytes
+          !
+          ! Last configuration change at 16:30:26 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R11
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          vrf definition FVRF
+           rd 1:1
+           !
+           address-family ipv4
+           exit-address-family
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$PCnHr/MqGVeC1P$t4n2B2zBNZ1yJL778h01NxxN1S/vO2I812k1TBomJmc
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          crypto ikev2 proposal IKEv2-PROP
+           encryption aes-cbc-256
+           integrity sha256
+           group 19
+          !
+          crypto ikev2 policy IKEv2-POL
+           match fvrf FVRF
+           proposal IKEv2-PROP
+          !
+          crypto ikev2 keyring IKEv2-KEY
+           peer dmvpn_node
+            address 0.0.0.0 0.0.0.0
+            pre-shared-key SJS@123
+           !
+          !
+          !
+          crypto ikev2 profile IKEv2-PROF
+           match fvrf FVRF
+           match identity remote address 0.0.0.0
+           authentication remote pre-share
+           authentication local pre-share
+           keyring local IKEv2-KEY
+          !
+          !
+          !
+          crypto ipsec transform-set IPSEC-TSET esp-gcm 256
+           mode transport
+          !
+          crypto ipsec profile IPSEC
+           set transform-set IPSEC-TSET
+           set ikev2-profile IKEv2-PROF
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.11 255.255.255.255
+           ipv6 address FD00::11/128
+           ipv6 enable
+          !
+          interface Tunnel3
+           ip address 10.8.19.11 255.255.255.0
+           no ip redirects
+           ip mtu 1400
+           ip nhrp authentication DMVPN
+           ip nhrp map 10.8.19.8 172.16.8.8
+           ip nhrp map multicast 172.16.8.8
+           ip nhrp network-id 3
+           ip nhrp nhs 10.8.19.8
+           ip tcp adjust-mss 1360
+           tunnel source GigabitEthernet0/0
+           tunnel mode gre multipoint
+           tunnel key 3
+           tunnel vrf FVRF
+           tunnel protection ipsec profile IPSEC
+          !
+          interface GigabitEthernet0/0
+           description TO R19 (WAN UNDERLAY)
+           vrf forwarding FVRF
+           ip address 172.16.11.11 255.255.255.0
+           ip access-group LOCKDOWN_TUNNEL in
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           description TO R12 (EXTRANET)
+           ip address 10.11.12.11 255.255.255.0
+           ip flow ingress
+           ip ospf network point-to-point
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 enable
+           ipv6 ospf 300 area 0
+           ipv6 ospf network point-to-point
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            topology base
+             redistribute ospf 200 metric 100000 10 255 1 1500
+            exit-af-topology
+            network 0.0.0.0
+            eigrp router-id 10.0.0.11
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            topology base
+             redistribute ospf 300 metric 100000 10 255 1 1500
+            exit-af-topology
+           exit-address-family
+          !
+          router ospf 200
+           network 10.11.12.0 0.0.0.255 area 0
+           default-information originate
+          !
+          ip forward-protocol nd
+          !
+          ip flow-export source Loopback0
+          ip flow-export version 5
+          ip flow-export destination 192.168.7.177 2055
+          ip flow-top-talkers
+           top 5
+           sort-by packets
+           cache-timeout 300000
+          !
+          no ip http server
+          no ip http secure-server
+          ip route vrf FVRF 172.16.0.0 255.255.0.0 172.16.11.19 name TO_CORE
+          !
+          ip access-list extended LOCKDOWN_TUNNEL
+           permit udp 172.16.0.0 0.0.255.255 host 172.16.11.11 eq isakmp
+           permit udp 172.16.0.0 0.0.255.255 host 172.16.11.11 eq non500-isakmp
+           permit esp 172.16.0.0 0.0.255.255 host 172.16.11.11
+           permit icmp 172.16.0.0 0.0.255.255 host 172.16.11.11 echo
+           permit icmp 172.16.0.0 0.0.255.255 host 172.16.11.11 echo-reply
+          !
+          !
+          ip prefix-list PL_DEFAULT_ONLY seq 5 permit 0.0.0.0/0
+          ipv6 router ospf 300
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: R11
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 240
+    y: -400
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 4488 bytes
+          !
+          ! Last configuration change at 16:31:43 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R12
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$g4DuGB/KNZKX2f$qiX58Ndyp2.risxcioQdl7qyA6.3PQ9ot0CB8iY.AW2
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.12 255.255.255.255
+           ipv6 address FD00::12/128
+          !
+          interface Loopback1
+           ip address 192.168.12.1 255.255.255.128
+           ip ospf network point-to-point
+           ipv6 address 2001:DB8:ACAD:12::1/64
+           ipv6 enable
+           ipv6 ospf 300 area 1
+           ipv6 ospf network point-to-point
+          !
+          interface Loopback2
+           ip address 192.168.12.129 255.255.255.128
+           ip ospf network point-to-point
+           ipv6 address 2001:DB8:ACAD:13::1/64
+           ipv6 enable
+           ipv6 ospf 300 area 1
+           ipv6 ospf network point-to-point
+          !
+          interface GigabitEthernet0/0
+           ip address 10.11.12.12 255.255.255.0
+           ip ospf network point-to-point
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 enable
+           ipv6 ospf 300 area 0
+           ipv6 ospf network point-to-point
+          !
+          interface GigabitEthernet0/1
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          router ospf 200
+           network 10.0.0.12 0.0.0.0 area 0
+           network 10.11.12.0 0.0.0.255 area 0
+           network 192.168.12.0 0.0.0.255 area 1
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          !
+          ipv6 router ospf 300
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n9
+    image_definition: null
+    label: R12
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 240
+    y: -560
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3486 bytes
+          !
+          ! Last configuration change at 16:23:08 UTC Sat Dec 12 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname SW5
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          username sjs privilege 15 secret 5 $1$Yy95$.nUNxAOxwNWJLSHQtdVT5/
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Vlan1
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           negotiation auto
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan1
+           ip address 10.5.3.5 255.255.255.0
+          !
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 10.5.3.3
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n10
+    image_definition: null
+    label: SW5
+    node_definition: iosvl2
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -381
+    y: -222
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3486 bytes
+          !
+          ! Last configuration change at 16:23:10 UTC Sat Dec 12 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname SW6
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          username sjs privilege 15 secret 5 $1$pDUH$vPiFu/HpL1Vj3ENrbYeaj1
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Vlan1
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           negotiation auto
+          !
+          interface GigabitEthernet0/1
+           negotiation auto
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          interface Vlan1
+           ip address 10.5.3.6 255.255.255.0
+          !
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 10.5.3.3
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n11
+    image_definition: null
+    label: SW6
+    node_definition: iosvl2
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -101
+    y: -222
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+
+          Current configuration : 8110 bytes
+          !
+          ! Last configuration change at 16:26:47 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime localtime show-timezone
+          no service password-encryption
+          !
+          hostname R13
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$oy4O3vuq/aotY9$5aERusVY44Tb74W6JlxQlH3Wu0GuPmVrjtNd4nCdO52
+          !
+          redundancy
+          !
+          !
+          !
+          class-map match-any CMAP_DEVICE_MGMT
+           match access-group name ACL_IPV4_SSH
+          class-map match-any CMAP_ICMP_PING
+           match access-group name ACL_IPV4_ICMP_PING
+          class-map match-any CMAP_ROUTING
+           match access-group name ACL_IPV4_BGP
+           match access-group name ACL_IPV4_EIGRP
+           match access-group name ACL_IPV6_EIGRP
+           match access-group name ACL_IPV6_BGP
+           match access-group name ACL_IPV6_ND
+          !
+          policy-map PMAP_CPP_IN
+           class CMAP_DEVICE_MGMT
+            police rate 40 pps conform-action transmit  exceed-action drop
+           class CMAP_ROUTING
+            police rate 100 pps conform-action transmit  exceed-action drop
+           class CMAP_ICMP_PING
+            police rate 15 pps burst 5 packets
+           class class-default
+            police rate 5 pps conform-action transmit  exceed-action drop
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.13 255.255.255.255
+           ipv6 address FD00::13/128
+          !
+          interface GigabitEthernet0/0
+           ip address 10.5.3.13 255.255.255.0
+           ip nat inside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::13 link-local
+          !
+          interface GigabitEthernet0/1
+           ip address 10.13.0.13 255.255.255.252
+           ip nat inside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::13 link-local
+           ipv6 enable
+          !
+          interface GigabitEthernet0/2
+           ip address 192.168.13.13 255.255.255.0
+           ip nat outside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FD00:13::13/64
+           ipv6 enable
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface GigabitEthernet0/0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+             distance eigrp 90 205
+             default-metric 100000 10 255 1 1500
+             redistribute bgp 65100 route-map RM_BGP_TO_EIGRP
+            exit-af-topology
+            network 10.0.0.13 0.0.0.0
+            network 10.5.3.13 0.0.0.0
+            network 10.6.3.13 0.0.0.0
+            network 10.13.0.13 0.0.0.0
+            eigrp router-id 10.0.0.13
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface GigabitEthernet0/0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            eigrp router-id 10.0.0.13
+           exit-address-family
+          !
+          router bgp 65100
+           bgp router-id 10.0.0.13
+           bgp log-neighbor-changes
+           no bgp default ipv4-unicast
+           neighbor 10.0.0.14 remote-as 65100
+           neighbor 10.0.0.14 password IBGP_PASS
+           neighbor 10.0.0.14 update-source Loopback0
+           neighbor 192.168.13.20 remote-as 64520
+           neighbor 192.168.13.20 ttl-security hops 1
+           neighbor 192.168.13.20 password EBGP_PASS
+           neighbor FD00::14 remote-as 65100
+           neighbor FD00::14 password IBGP_PASS
+           neighbor FD00::14 update-source Loopback0
+           neighbor FD00:13::20 remote-as 64520
+           neighbor FD00:13::20 ttl-security hops 1
+           neighbor FD00:13::20 password EBGP_PASS
+           !
+           address-family ipv4
+            network 192.0.2.0 mask 255.255.255.128
+            neighbor 10.0.0.14 activate
+            neighbor 10.0.0.14 next-hop-self
+            neighbor 192.168.13.20 activate
+            neighbor 192.168.13.20 route-map RM_BGP_OUTBOUND out
+           exit-address-family
+           !
+           address-family ipv6
+            network 2001:DB8:ACAD::/48 route-map RM_SET_MED
+            network FD00::13/128
+            neighbor FD00::14 activate
+            neighbor FD00::14 next-hop-self
+            neighbor FD00:13::20 activate
+            neighbor FD00:13::20 prefix-list PL_IPV6_OUT out
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip nat pool NAT_POOL 192.0.2.1 192.0.2.126 prefix-length 25
+          ip nat inside source list ACL_NAT pool NAT_POOL overload
+          ip route 192.0.2.0 255.255.255.128 Null0 name NAT_POOL_FOR_BGP
+          ip ssh version 2
+          !
+          ip access-list standard ACL_NAT
+           deny   192.168.14.0 0.0.0.255
+           deny   192.168.13.0 0.0.0.255
+           permit 10.0.0.0 0.255.255.255
+           permit 192.168.0.0 0.0.255.255
+          !
+          ip access-list extended ACL_IPV4_BGP
+           permit tcp any any eq bgp
+           permit tcp any eq bgp any
+          ip access-list extended ACL_IPV4_EIGRP
+           permit eigrp any any
+          ip access-list extended ACL_IPV4_ICMP_PING
+           permit icmp any any echo
+          ip access-list extended ACL_IPV4_SSH
+           permit tcp any any eq 22
+          !
+          !
+          ip prefix-list PL_DEFAULT_ONLY seq 5 permit 0.0.0.0/0
+          !
+          ip prefix-list PL_LOCAL_NAT_POOL seq 5 permit 192.0.2.0/25
+          ipv6 route 2001:DB8:ACAD::/48 Null0 name SJS_SUMMARY
+          ipv6 ioam timestamp
+          !
+          !
+          ipv6 prefix-list PL_IPV6_OUT seq 5 permit 2001:DB8:ACAD::/48
+          route-map RM_SET_MED permit 10
+           set metric 13
+          !
+          route-map RM_BGP_TO_EIGRP permit 10
+           match ip address prefix-list PL_DEFAULT_ONLY
+          !
+          route-map RM_BGP_OUTBOUND permit 10
+           description ONLY ALLOW NAT POOL OUTBOUND
+           match ip address prefix-list PL_LOCAL_NAT_POOL
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          ipv6 access-list ACL_IPV6_BGP
+           permit tcp any any eq bgp
+           permit tcp any eq bgp any
+          !
+          ipv6 access-list ACL_IPV6_EIGRP
+           permit 88 any any
+          !
+          ipv6 access-list ACL_IPV6_ND
+           permit icmp any any nd-ns
+           permit icmp any any nd-na
+          !
+          control-plane
+           service-policy input PMAP_CPP_IN
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n12
+    image_definition: null
+    label: R13
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -101
+    y: -382
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+
+          Current configuration : 8255 bytes
+          !
+          ! Last configuration change at 16:27:13 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime localtime show-timezone
+          no service password-encryption
+          !
+          hostname R14
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface Loopback0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authorization exec default none
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip domain name sjsccnp.net
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$870REkANBSEJhP$JIGRCaU8ePaHp/slUqssi30xmLQPoCL62CGK.2iYFSE
+          !
+          redundancy
+          !
+          !
+          !
+          class-map match-any CMAP_DEVICE_MGMT
+           match access-group name ACL_IPV4_SSH
+          class-map match-any CMAP_ICMP_PING
+           match access-group name ACL_IPV4_ICMP_PING
+          class-map match-any CMAP_ROUTING
+           match access-group name ACL_IPV4_BGP
+           match access-group name ACL_IPV4_EIGRP
+           match access-group name ACL_IPV6_EIGRP
+           match access-group name ACL_IPV6_BGP
+           match access-group name ACL_IPV6_ND
+          !
+          policy-map PMAP_CPP_IN
+           class CMAP_DEVICE_MGMT
+            police rate 40 pps conform-action transmit  exceed-action drop
+           class CMAP_ROUTING
+            police rate 100 pps conform-action transmit  exceed-action drop
+           class CMAP_ICMP_PING
+            police rate 15 pps burst 5 packets
+           class class-default
+            police rate 5 pps conform-action transmit  exceed-action drop
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.14 255.255.255.255
+           ipv6 address FD00::14/128
+          !
+          interface GigabitEthernet0/0
+           ip address 10.5.3.14 255.255.255.0
+           ip nat inside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::14 link-local
+          !
+          interface GigabitEthernet0/1
+           ip address 10.13.0.14 255.255.255.252
+           ip nat inside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FE80::14 link-local
+           ipv6 enable
+          !
+          interface GigabitEthernet0/2
+           ip address 192.168.14.14 255.255.255.0
+           ip nat outside
+           ip virtual-reassembly in
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FD00:14::14/64
+           ipv6 enable
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          !
+          router eigrp SJS
+           !
+           address-family ipv4 unicast autonomous-system 100
+            !
+            af-interface GigabitEthernet0/0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+             redistribute bgp 65100 route-map RM_BGP_TO_EIGRP
+            exit-af-topology
+            network 10.0.0.14 0.0.0.0
+            network 10.5.3.14 0.0.0.0
+            network 10.13.0.14 0.0.0.0
+            eigrp router-id 10.0.0.14
+           exit-address-family
+           !
+           address-family ipv6 unicast autonomous-system 100
+            !
+            af-interface GigabitEthernet0/0
+             authentication mode hmac-sha-256 SecretKey123
+            exit-af-interface
+            !
+            topology base
+            exit-af-topology
+            eigrp router-id 10.0.0.14
+           exit-address-family
+          !
+          router bgp 65100
+           bgp router-id 10.0.0.14
+           bgp log-neighbor-changes
+           no bgp default ipv4-unicast
+           neighbor 10.0.0.13 remote-as 65100
+           neighbor 10.0.0.13 password IBGP_PASS
+           neighbor 10.0.0.13 update-source Loopback0
+           neighbor 192.168.14.20 remote-as 64520
+           neighbor 192.168.14.20 ttl-security hops 1
+           neighbor 192.168.14.20 password EBGP_PASS
+           neighbor FD00::13 remote-as 65100
+           neighbor FD00::13 password IBGP_PASS
+           neighbor FD00::13 update-source Loopback0
+           neighbor FD00:14::20 remote-as 64520
+           neighbor FD00:14::20 ttl-security hops 1
+           neighbor FD00:14::20 password EBGP_PASS
+           !
+           address-family ipv4
+            network 192.0.2.128 mask 255.255.255.128
+            neighbor 10.0.0.13 activate
+            neighbor 10.0.0.13 next-hop-self
+            neighbor 192.168.14.20 activate
+            neighbor 192.168.14.20 route-map RM_BGP_INBOUND in
+            neighbor 192.168.14.20 route-map RM_BGP_OUTBOUND out
+           exit-address-family
+           !
+           address-family ipv6
+            network 2001:DB8:ACAD::/48 route-map RM_SET_MED
+            network FD00::14/128
+            neighbor FD00::13 activate
+            neighbor FD00::13 next-hop-self
+            neighbor FD00:14::20 activate
+            neighbor FD00:14::20 prefix-list PL_IPV6_OUT out
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip nat pool NAT_POOL 192.0.2.129 192.0.2.254 prefix-length 25
+          ip nat inside source list ACL_NAT pool NAT_POOL overload
+          ip route 192.0.2.128 255.255.255.128 Null0 name NAT_POOL_FOR_BGP
+          ip ssh version 2
+          !
+          ip access-list standard ACL_NAT
+           deny   192.168.13.0 0.0.0.255
+           deny   192.168.14.0 0.0.0.255
+           permit 10.0.0.0 0.255.255.255
+           permit 192.168.0.0 0.0.255.255
+          !
+          ip access-list extended ACL_IPV4_BGP
+           permit tcp any any eq bgp
+           permit tcp any eq bgp any
+          ip access-list extended ACL_IPV4_EIGRP
+           permit eigrp any any
+          ip access-list extended ACL_IPV4_ICMP_PING
+           permit icmp any any echo
+          ip access-list extended ACL_IPV4_SSH
+           permit tcp any any eq 22
+          !
+          !
+          ip prefix-list PL_DEFAULT_ONLY seq 5 permit 0.0.0.0/0
+          !
+          ip prefix-list PL_LOCAL_NAT_POOL seq 5 permit 192.0.2.128/25
+          ipv6 route 2001:DB8:ACAD::/48 Null0 name SJS_SUMMARY
+          ipv6 ioam timestamp
+          !
+          !
+          ipv6 prefix-list PL_IPV6_OUT seq 5 permit 2001:DB8:ACAD::/48
+          route-map RM_SET_MED permit 10
+           set metric 14
+          !
+          route-map RM_BGP_INBOUND permit 10
+           description PRIMARY DEFAULT PATH
+           match ip address prefix-list PL_DEFAULT_ONLY
+           set local-preference 200
+          !
+          route-map RM_BGP_TO_EIGRP permit 10
+           match ip address prefix-list PL_DEFAULT_ONLY
+           set metric 100000 10 255 1 1500
+          !
+          route-map RM_BGP_OUTBOUND permit 10
+           description ONLY ALLOW NAT POOL OUTBOUND
+           match ip address prefix-list PL_LOCAL_NAT_POOL
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          ipv6 access-list ACL_IPV6_BGP
+           permit tcp any any eq bgp
+           permit tcp any eq bgp any
+          !
+          ipv6 access-list ACL_IPV6_EIGRP
+           permit 88 any any
+          !
+          ipv6 access-list ACL_IPV6_ND
+           permit icmp any any nd-ns
+           permit icmp any any nd-na
+          !
+          control-plane
+           service-policy input PMAP_CPP_IN
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n13
+    image_definition: null
+    label: R14
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -381
+    y: -382
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3042 bytes
+          !
+          ! Last configuration change at 16:31:38 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R19
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          no aaa new-model
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          no ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           ip address 172.16.8.19 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           ip address 172.16.9.19 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           ip address 172.16.11.19 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login
+           transport input none
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n14
+    image_definition: null
+    label: R19
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 160
+    y: -225
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 4980 bytes
+          !
+          ! Last configuration change at 16:31:39 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname R20
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          aaa new-model
+          !
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_LOCAL local
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          ip cef
+          ipv6 unicast-routing
+          ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          username sjs privilege 15 secret 9 $9$mKWpFc3eDfmBnf$YWfJFwKcM3DZcNOC48L7pwkfDaPXiRIzo1IGv2FU1kQ
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface Loopback0
+           ip address 10.0.0.20 255.255.255.255
+           ipv6 address 2001:DB8:FFFF::20/128
+          !
+          interface Loopback1
+           ip address 198.51.100.1 255.255.255.128
+           ipv6 address 2001:DB8:198:51::1/64
+          !
+          interface Loopback2
+           ip address 198.51.100.129 255.255.255.128
+          !
+          interface Loopback3
+           ip address 203.0.113.1 255.255.255.128
+          !
+          interface Loopback4
+           ip address 203.0.113.129 255.255.255.128
+          !
+          interface Loopback5
+           ip address 8.8.8.8 255.255.255.255
+           ipv6 address 2001:4860:4860::8888/128
+          !
+          interface GigabitEthernet0/0
+           ip address 192.168.13.20 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FD00:13::20/64
+           ipv6 enable
+          !
+          interface GigabitEthernet0/1
+           ip address 192.168.14.20 255.255.255.0
+           duplex auto
+           speed auto
+           media-type rj45
+           ipv6 address FD00:14::20/64
+           ipv6 enable
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          router bgp 64520
+           bgp router-id 10.0.0.20
+           bgp log-neighbor-changes
+           no bgp default ipv4-unicast
+           neighbor 192.168.13.13 remote-as 65100
+           neighbor 192.168.13.13 ttl-security hops 1
+           neighbor 192.168.13.13 password EBGP_PASS
+           neighbor 192.168.14.14 remote-as 65100
+           neighbor 192.168.14.14 ttl-security hops 1
+           neighbor 192.168.14.14 password EBGP_PASS
+           neighbor FD00:13::13 remote-as 65100
+           neighbor FD00:13::13 ttl-security hops 1
+           neighbor FD00:13::13 password EBGP_PASS
+           neighbor FD00:14::14 remote-as 65100
+           neighbor FD00:14::14 ttl-security hops 1
+           neighbor FD00:14::14 password EBGP_PASS
+           !
+           address-family ipv4
+            network 0.0.0.0
+            network 198.51.100.0 mask 255.255.255.128
+            network 198.51.100.128 mask 255.255.255.128
+            network 203.0.113.0 mask 255.255.255.128
+            network 203.0.113.128 mask 255.255.255.128
+            neighbor 192.168.13.13 activate
+            neighbor 192.168.14.14 activate
+           exit-address-family
+           !
+           address-family ipv6
+            network ::/0
+            network 2001:DB8:198:51::/64
+            neighbor FD00:13::13 activate
+            neighbor FD00:14::14 activate
+           exit-address-family
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          ip route 0.0.0.0 0.0.0.0 Null0 name ISP_DEFAULT
+          !
+          ipv6 route ::/0 Null0 name ISP_DEFAULT
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login authentication AAA_LOCAL
+           transport input ssh
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n15
+    image_definition: null
+    label: R20
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -244
+    y: -565
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3426 bytes
+          !
+          ! Last configuration change at 16:35:04 UTC Sat Dec 12 2026
+          !
+          version 15.2
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          service compress-config
+          !
+          hostname C15
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          username user privilege 15 password 0 pass
+          username sjs privilege 15 secret 5 $1$ZDrG$mk0NGVfjYaA6RnkcQbrR.0
+          aaa new-model
+          !
+          !
+          aaa group server radius AAA_RADIUS_SERVERS
+           server name C16
+           ip radius source-interface GigabitEthernet0/0
+          !
+          aaa authentication login default none
+          aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+          aaa authentication enable default group AAA_RADIUS_SERVERS enable
+          aaa authorization exec default local
+          aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+          !
+          !
+          !
+          !
+          !
+          !
+          aaa session-id common
+          !
+          !
+          !
+          !
+          !
+          !
+          ip dhcp excluded-address 192.168.1.0 192.168.1.9
+          !
+          ip dhcp pool DHCP_S1_MGMT
+           network 192.168.1.0 255.255.255.192
+           default-router 192.168.1.1
+           domain-name sjsccnp.net
+           dns-server 8.8.8.8 8.8.4.4
+          !
+          !
+          ip domain-name sjsccnp.net
+          ip cef
+          no ipv6 cef
+          !
+          !
+          !
+          spanning-tree mode pvst
+          spanning-tree extend system-id
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           no switchport
+           ip address 192.168.7.15 255.255.255.192
+           negotiation auto
+           ipv6 address 2001:DB8:ACAD:15::15/64
+          !
+          interface GigabitEthernet0/1
+           negotiation auto
+          !
+          interface GigabitEthernet0/2
+           negotiation auto
+          !
+          interface GigabitEthernet0/3
+           negotiation auto
+          !
+          ip forward-protocol nd
+          !
+          ip http server
+          ip http secure-server
+          !
+          ip route 0.0.0.0 0.0.0.0 192.168.7.1
+          ip ssh version 2
+          ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+          ip scp server enable
+          !
+          !
+          ipv6 route ::/0 2001:DB8:ACAD:15::7
+          !
+          !
+          !
+          !
+          !
+          radius server C16
+           address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+           timeout 2
+           key sjs123
+          !
+          !
+          control-plane
+          !
+          banner exec ^CCThis is C15, the DHCP and SCP server^C
+          banner incoming ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          banner login ^C
+          IOSv - Cisco Systems Confidential -
+
+          Supplemental End User License Restrictions
+
+          This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+          By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+          ^C
+          !
+          line con 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line aux 0
+           exec-timeout 0 0
+           privilege level 15
+           logging synchronous
+          line vty 0 4
+           exec-timeout 0 0
+           authorization exec AAA_AUTHZ_RADIUS
+           login authentication AAA_AUTHC_RADIUS
+           transport input ssh
+          !
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n16
+    image_definition: null
+    label: C15 (DHCP/SCP)
+    node_definition: iosvl2
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 240
+    y: 160
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          Building configuration...
+
+          Current configuration : 3087 bytes
+          !
+          ! Last configuration change at 16:36:55 UTC Sat Dec 12 2026
+          !
+          version 15.9
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname H18
+          !
+          boot-start-marker
+          boot-end-marker
+          !
+          !
+          no logging console
+          !
+          no aaa new-model
+          !
+          !
+          !
+          mmi polling-interval 60
+          no mmi auto-configure
+          no mmi pvc
+          mmi snmp-timeout 180
+          !
+          !
+          !
+          !
+          !
+          no ip routing
+          !
+          !
+          !
+          !
+          !
+          !
+          no ip cef
+          no ipv6 cef
+          !
+          multilink bundle-name authenticated
+          !
+          !
+          !
+          !
+          !
+          redundancy
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          !
+          interface GigabitEthernet0/0
+           ip address dhcp
+           no ip route-cache
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/1
+           no ip address
+           no ip route-cache
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/2
+           no ip address
+           no ip route-cache
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          interface GigabitEthernet0/3
+           no ip address
+           no ip route-cache
+           shutdown
+           duplex auto
+           speed auto
+           media-type rj45
+          !
+          ip forward-protocol nd
+          !
+          !
+          no ip http server
+          no ip http secure-server
+          !
+          ipv6 ioam timestamp
+          !
+          !
+          !
+          control-plane
+          !
+          banner exec ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner incoming ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          banner login ^C
+          **************************************************************************
+          * IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+          * education. IOSv is provided as-is and is not supported by Cisco's      *
+          * Technical Advisory Center. Any use or disclosure, in whole or in part, *
+          * of the IOSv Software or Documentation to any third party for any       *
+          * purposes is expressly prohibited except as otherwise authorized by     *
+          * Cisco in writing.                                                      *
+          **************************************************************************^C
+          !
+          line con 0
+           exec-timeout 0 0
+           logging synchronous
+          line aux 0
+          line vty 0 4
+           exec-timeout 0 0
+           login
+           transport input none
+          !
+          no scheduler allocate
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n17
+    image_definition: null
+    label: H18
+    node_definition: iosv
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -381
+    y: 356
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration:
+      - name: clients.conf
+        content: |-
+          client localhost {
+              ipaddr = 10.0.0.3
+              secret = sjs123
+              require_message_authenticator = no
+              nas_type = other
+          }
+      - name: radiusd.conf
+        content: |
+          # Basic freeRADIUS onfiguration
+          #
+          # This is what's included in the new container image for 2.9.1
+          # It's basically the stripped down version of the radiusd.conf that
+          # ships with the freeRADIUS distribution minus all the comments. Also:
+          # - no clients.conf dir inclusion (a wildcard client is defined below, note
+          #   the shared secret)
+          # - a few more lines/sections have been commented out that were found to not
+          #   be required for very basic RADIUS testing.
+          #
+          # NOTE it should be possible to successfully use this radiusd.conf with the
+          #      container image that ships with CML 2.9.0
+
+          prefix = /usr
+          exec_prefix = /usr
+          sysconfdir = /etc
+          localstatedir = /var
+          sbindir = ${exec_prefix}/sbin
+          logdir = /var/log/freeradius
+          raddbdir = /etc/freeradius/3.0
+          radacctdir = ${logdir}/radacct
+          name = freeradius
+          confdir = ${raddbdir}
+          modconfdir = ${confdir}/mods-config
+          certdir = ${confdir}/certs
+          cadir   = ${confdir}/certs
+          run_dir = ${localstatedir}/run/${name}
+          db_dir = ${raddbdir}
+          libdir = /usr/lib/freeradius
+          pidfile = ${run_dir}/${name}.pid
+          max_request_time = 30
+          cleanup_delay = 5
+          max_requests = 16384
+          hostname_lookups = no
+
+          log {
+              destination = syslog
+              colourise = yes
+              file = ${logdir}/radius.log
+              syslog_facility = daemon
+              stripped_names = no
+              auth = yes
+              auth_reject = yes
+              auth_badpass = yes
+              auth_goodpass = yes
+              msg_denied = "You are already logged in - access denied"
+          }
+
+          checkrad = ${sbindir}/checkrad
+
+          #ENV {
+          #}
+
+          security {
+              user = freerad
+              group = freerad
+              allow_core_dumps = no
+              max_attributes = 200
+              reject_delay = 1
+              status_server = yes
+          }
+
+          proxy_requests = no
+          #$INCLUDE proxy.conf
+
+          #$INCLUDE clients.conf
+          client all-devices {
+              ipaddr = *
+              secret = sjs123
+              require_message_authenticator = no
+              nas_type = cisco
+          }
+
+          thread pool {
+              start_servers = 5
+              max_servers = 32
+              min_spare_servers = 3
+              max_spare_servers = 10
+              max_requests_per_server = 0
+              auto_limit_acct = no
+          }
+
+          modules {
+              $INCLUDE mods-enabled/
+          }
+
+          #instantiate {
+          #}
+
+          policy {
+              $INCLUDE policy.d/
+          }
+
+          $INCLUDE sites-enabled/
+      - name: users
+        content: |-
+          testuser Cleartext-Password := "testpassword"
+              Service-Type = NAS-Prompt-User,
+              Cisco-AVPair = "shell:priv-lvl=15"
+          $enab15$ Cleartext-Password := "testpassword"
+      - name: boot.sh
+        content: |+
+          # insert more commands here
+          # ip address add dev eth1 10.0.0.1/24
+          # ip link set dev eth1 up
+          #
+          # keep the next line to indicate that the machine is ready
+
+          ip address add 192.168.7.66/26 dev eth0
+          ip -6 addr add 2001:db8:acad:16::16/64 dev eth0
+          ip link set dev eth0 up
+          ip route add default via 192.168.7.65
+          ip -6 route add default via 2001:db8:acad:16::7 dev eth0
+          ip -4 addr show dev eth0 >/dev/console 2>&1
+          ip -6 addr show dev eth0 >/dev/console 2>&1
+          ip route show >/dev/console 2>&1
+          ping -c 3 192.168.7.65 >/dev/console 2>&1
+          echo "READY" >/dev/console
+          exit 0
+
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n18
+    image_definition: null
+    label: C16 (FreeRADIUS)
+    node_definition: radius
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 226
+    y: 322
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i1
+        label: eth1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i2
+        label: eth2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i3
+        label: eth3
+        mac_address: null
+        type: physical
+        slot: 3
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n19
+    image_definition: null
+    label: C17 (NetFlow)
+    node_definition: ubuntu
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 80
+    y: 360
+    interfaces:
+      - id: i0
+        label: ens2
+        mac_address: null
+        type: physical
+        slot: 0
+links:
+  - id: l0
+    n1: n2
+    n2: n3
+    i1: i3
+    i2: i3
+    conditioning: {}
+    label: R3-GigabitEthernet0/2<->R4-GigabitEthernet0/2
+  - id: l1
+    n1: n0
+    n2: n2
+    i1: i1
+    i2: i1
+    conditioning: {}
+    label: SW1-GigabitEthernet0/0<->R3-GigabitEthernet0/0
+  - id: l2
+    n1: n1
+    n2: n3
+    i1: i1
+    i2: i1
+    conditioning: {}
+    label: SW2-GigabitEthernet0/0<->R4-GigabitEthernet0/0
+  - id: l3
+    n1: n1
+    n2: n2
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: SW2-GigabitEthernet0/1<->R3-GigabitEthernet0/1
+  - id: l4
+    n1: n0
+    n2: n3
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: SW1-GigabitEthernet0/1<->R4-GigabitEthernet0/1
+  - id: l5
+    n1: n2
+    n2: n10
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: R3-GigabitEthernet0/3<->SW5-GigabitEthernet0/0
+  - id: l6
+    n1: n3
+    n2: n11
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: R4-GigabitEthernet0/3<->SW6-GigabitEthernet0/0
+  - id: l7
+    n1: n2
+    n2: n5
+    i1: i5
+    i2: i1
+    conditioning: {}
+    label: R3-GigabitEthernet0/4<->R8-GigabitEthernet0/0
+  - id: l8
+    n1: n3
+    n2: n5
+    i1: i5
+    i2: i2
+    conditioning: {}
+    label: R4-GigabitEthernet0/4<->R8-GigabitEthernet0/1
+  - id: l9
+    n1: n3
+    n2: n4
+    i1: i6
+    i2: i1
+    conditioning: {}
+    label: R4-GigabitEthernet0/5<->R7-GigabitEthernet0/0
+  - id: l10
+    n1: n2
+    n2: n4
+    i1: i6
+    i2: i2
+    conditioning: {}
+    label: R3-GigabitEthernet0/5<->R7-GigabitEthernet0/1
+  - id: l11
+    n1: n5
+    n2: n14
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: R8-GigabitEthernet0/2<->WAN-GigabitEthernet0/0
+  - id: l12
+    n1: n14
+    n2: n6
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: WAN-GigabitEthernet0/1<->R9-GigabitEthernet0/0
+  - id: l13
+    n1: n14
+    n2: n8
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: WAN-GigabitEthernet0/2<->R11-GigabitEthernet0/0
+  - id: l14
+    n1: n6
+    n2: n7
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: R9-GigabitEthernet0/1<->R10-GigabitEthernet0/0
+  - id: l15
+    n1: n8
+    n2: n9
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: R11-GigabitEthernet0/1<->R12-GigabitEthernet0/0
+  - id: l16
+    n1: n11
+    n2: n12
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: SW6-GigabitEthernet0/1<->R13-GigabitEthernet0/0
+  - id: l17
+    n1: n10
+    n2: n13
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: SW5-GigabitEthernet0/1<->R14-GigabitEthernet0/0
+  - id: l18
+    n1: n10
+    n2: n11
+    i1: i3
+    i2: i3
+    conditioning: {}
+    label: SW5-GigabitEthernet0/2<->SW6-GigabitEthernet0/2
+  - id: l19
+    n1: n12
+    n2: n13
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: R13-GigabitEthernet0/1<->R14-GigabitEthernet0/1
+  - id: l20
+    n1: n15
+    n2: n12
+    i1: i1
+    i2: i3
+    conditioning: {}
+    label: R20 (ISP)-GigabitEthernet0/0<->R13-GigabitEthernet0/2
+  - id: l21
+    n1: n15
+    n2: n13
+    i1: i2
+    i2: i3
+    conditioning: {}
+    label: R20 (ISP)-GigabitEthernet0/1<->R14-GigabitEthernet0/2
+  - id: l22
+    n1: n4
+    n2: n16
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: R7-GigabitEthernet0/2<->C15-GigabitEthernet0/0
+  - id: l23
+    n1: n17
+    n2: n0
+    i1: i1
+    i2: i3
+    conditioning: {}
+    label: iosv-0-GigabitEthernet0/0<->SW1-GigabitEthernet0/2
+  - id: l24
+    n1: n4
+    n2: n18
+    i1: i4
+    i2: i0
+    conditioning: {}
+    label: R7-GigabitEthernet0/3<->C16 (FreeRADIUS)-eth0
+  - id: l25
+    n1: n19
+    n2: n4
+    i1: i0
+    i2: i5
+    conditioning: {}
+    label: ubuntu-0-ens2<->R7-GigabitEthernet0/4
+lab:
+  description: |-
+    Lab environment based on a small to mid-size enterprise network. Created by Samuel J. Smith, December 2026.
+
+    Lab Repo: github.com/samuel-jacob-smith/ccnp-lab-01-enterprise
+
+    See README for further details.
+  notes: ''
+  title: CCNP Lab 01 - Enterprise v1.0
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.1

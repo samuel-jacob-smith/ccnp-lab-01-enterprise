@@ -1,0 +1,156 @@
+Building configuration...
+
+Current configuration : 3426 bytes
+!
+! Last configuration change at 16:35:04 UTC Sat Dec 12 2026
+!
+version 15.2
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+service compress-config
+!
+hostname C15
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no logging console
+!
+username user privilege 15 password 0 pass
+username sjs privilege 15 secret 5 $1$ZDrG$mk0NGVfjYaA6RnkcQbrR.0
+aaa new-model
+!
+!
+aaa group server radius AAA_RADIUS_SERVERS
+ server name C16
+ ip radius source-interface GigabitEthernet0/0
+!
+aaa authentication login default none
+aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+aaa authentication enable default group AAA_RADIUS_SERVERS enable
+aaa authorization exec default local
+aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+!
+!
+!
+!
+!
+!
+aaa session-id common
+!
+!
+!
+!
+!
+!
+ip dhcp excluded-address 192.168.1.0 192.168.1.9
+!
+ip dhcp pool DHCP_S1_MGMT
+ network 192.168.1.0 255.255.255.192
+ default-router 192.168.1.1
+ domain-name sjsccnp.net
+ dns-server 8.8.8.8 8.8.4.4
+!
+!
+ip domain-name sjsccnp.net
+ip cef
+no ipv6 cef
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface GigabitEthernet0/0
+ no switchport
+ ip address 192.168.7.15 255.255.255.192
+ negotiation auto
+ ipv6 address 2001:DB8:ACAD:15::15/64
+!
+interface GigabitEthernet0/1
+ negotiation auto
+!
+interface GigabitEthernet0/2
+ negotiation auto
+!
+interface GigabitEthernet0/3
+ negotiation auto
+!
+ip forward-protocol nd
+!
+ip http server
+ip http secure-server
+!
+ip route 0.0.0.0 0.0.0.0 192.168.7.1
+ip ssh version 2
+ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+ip scp server enable
+!
+!
+ipv6 route ::/0 2001:DB8:ACAD:15::7
+!
+!
+!
+!
+!
+radius server C16
+ address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+ timeout 2
+ key sjs123
+!
+!
+control-plane
+!
+banner exec ^CCThis is C15, the DHCP and SCP server^C
+banner incoming ^C
+IOSv - Cisco Systems Confidential -
+
+Supplemental End User License Restrictions
+
+This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+^C
+banner login ^C
+IOSv - Cisco Systems Confidential -
+
+Supplemental End User License Restrictions
+
+This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
+
+By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
+^C
+!
+line con 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line aux 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line vty 0 4
+ exec-timeout 0 0
+ authorization exec AAA_AUTHZ_RADIUS
+ login authentication AAA_AUTHC_RADIUS
+ transport input ssh
+!
+!
+end

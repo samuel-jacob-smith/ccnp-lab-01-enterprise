@@ -1,0 +1,273 @@
+Building configuration...
+
+Current configuration : 6329 bytes
+!
+! Last configuration change at 16:30:31 UTC Sat Dec 12 2026
+!
+version 15.9
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R9
+!
+boot-start-marker
+boot-end-marker
+!
+!
+vrf definition FVRF
+ rd 1:1
+ !
+ address-family ipv4
+ exit-address-family
+!
+no logging console
+!
+aaa new-model
+!
+!
+aaa group server radius AAA_RADIUS_SERVERS
+ server name C16
+ ip radius source-interface Loopback0
+!
+aaa authentication login default none
+aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+aaa authorization exec default none
+aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+!
+!
+!
+!
+!
+aaa session-id common
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip domain name sjsccnp.net
+ip cef
+ipv6 unicast-routing
+ipv6 cef
+!
+multilink bundle-name authenticated
+!
+!
+!
+!
+username sjs privilege 15 secret 9 $9$r6Hl.h1NIPro7f$9NE1ibE6vmFb.WETEN8dxupysje.7iyRnvD3UucuMig
+!
+redundancy
+!
+!
+!
+!
+crypto ikev2 proposal IKEv2-PROP
+ encryption aes-cbc-256
+ integrity sha256
+ group 19
+!
+crypto ikev2 policy IKEv2-POL
+ match fvrf FVRF
+ proposal IKEv2-PROP
+!
+crypto ikev2 keyring IKEv2-KEY
+ peer dmvpn_node
+  address 0.0.0.0 0.0.0.0
+  pre-shared-key SJS@123
+ !
+!
+!
+crypto ikev2 profile IKEv2-PROF
+ match fvrf FVRF
+ match identity remote address 0.0.0.0
+ authentication remote pre-share
+ authentication local pre-share
+ keyring local IKEv2-KEY
+!
+!
+!
+crypto ipsec transform-set IPSEC-TSET esp-gcm 256
+ mode transport
+!
+crypto ipsec profile IPSEC
+ set transform-set IPSEC-TSET
+ set ikev2-profile IKEv2-PROF
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 10.0.0.9 255.255.255.255
+ ipv6 address FD00::9/128
+!
+interface Tunnel3
+ ip address 10.8.19.9 255.255.255.0
+ no ip redirects
+ ip mtu 1400
+ ip nhrp authentication DMVPN
+ ip nhrp map 10.8.19.8 172.16.8.8
+ ip nhrp map multicast 172.16.8.8
+ ip nhrp network-id 3
+ ip nhrp nhs 10.8.19.8
+ ip tcp adjust-mss 1360
+ tunnel source GigabitEthernet0/0
+ tunnel mode gre multipoint
+ tunnel key 3
+ tunnel vrf FVRF
+ tunnel protection ipsec profile IPSEC
+!
+interface GigabitEthernet0/0
+ description TO R19 (WAN UNDERLAY)
+ vrf forwarding FVRF
+ ip address 172.16.9.9 255.255.255.0
+ ip access-group LOCKDOWN_TUNNEL in
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/1
+ ip address 10.9.10.9 255.255.255.0
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/2
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+interface GigabitEthernet0/3
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+ media-type rj45
+!
+!
+router eigrp SJS
+ !
+ address-family ipv4 unicast autonomous-system 100
+  !
+  af-interface Loopback0
+   passive-interface
+  exit-af-interface
+  !
+  topology base
+  exit-af-topology
+  network 0.0.0.0
+  eigrp router-id 10.0.0.9
+  eigrp stub connected summary leak-map RM_EIGRP_LEAK
+ exit-address-family
+ !
+ address-family ipv6 unicast autonomous-system 100
+  !
+  topology base
+  exit-af-topology
+ exit-address-family
+!
+ip forward-protocol nd
+!
+!
+no ip http server
+no ip http secure-server
+ip route vrf FVRF 172.16.0.0 255.255.0.0 172.16.9.19 name TO_CORE
+!
+ip access-list extended LOCKDOWN_TUNNEL
+ permit udp 172.16.0.0 0.0.255.255 host 172.16.9.9 eq isakmp
+ permit udp 172.16.0.0 0.0.255.255 host 172.16.9.9 eq non500-isakmp
+ permit esp 172.16.0.0 0.0.255.255 host 172.16.9.9
+ permit icmp 172.16.0.0 0.0.255.255 host 172.16.9.9 echo
+ permit icmp 172.16.0.0 0.0.255.255 host 172.16.9.9 echo-reply
+!
+!
+ip prefix-list PL_DEFAULT_ONLY seq 5 permit 0.0.0.0/0
+!
+ip prefix-list PL_R10_VLANS seq 5 permit 192.168.10.0/24 le 32
+ip prefix-list PL_R10_VLANS seq 10 permit 10.0.0.10/32
+ipv6 ioam timestamp
+!
+route-map RM_EIGRP_LEAK permit 10
+ description LEAK R10 VLANS OVER WAN TO R8
+ match ip address prefix-list PL_R10_VLANS
+ match interface Tunnel3
+!
+route-map RM_EIGRP_LEAK permit 20
+ description LEAK R8 DEFAULT OVER LAN TO R10
+ match ip address prefix-list PL_DEFAULT_ONLY
+ match interface GigabitEthernet0/1
+!
+!
+!
+!
+radius server C16
+ address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+ timeout 2
+ key sjs123
+!
+!
+control-plane
+!
+banner exec ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+banner incoming ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+banner login ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+!
+line con 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line aux 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line vty 0 4
+ exec-timeout 0 0
+ authorization exec AAA_AUTHZ_RADIUS
+ login authentication AAA_AUTHC_RADIUS
+ transport input ssh
+!
+no scheduler allocate
+!
+end

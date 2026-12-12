@@ -1,0 +1,278 @@
+Building configuration...
+
+Current configuration : 6249 bytes
+!
+! Last configuration change at 16:15:06 UTC Sat Dec 12 2026
+!
+version 15.9
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R7
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no logging console
+!
+aaa new-model
+!
+!
+aaa group server radius AAA_RADIUS_SERVERS
+ server name C16
+ ip radius source-interface Loopback0
+!
+aaa authentication login default none
+aaa authentication login AAA_AUTHC_RADIUS group AAA_RADIUS_SERVERS local
+aaa authorization exec default none
+aaa authorization exec AAA_AUTHZ_RADIUS group AAA_RADIUS_SERVERS if-authenticated
+!
+!
+!
+!
+!
+aaa session-id common
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip domain name sjsccnp.net
+ip cef
+ipv6 unicast-routing
+ipv6 cef
+!
+multilink bundle-name authenticated
+!
+!
+!
+key chain KC_BFD_AUTH
+ key 1
+  key-string BFD_SECRET123
+!
+!
+username sjs privilege 15 secret 9 $9$83s8Pb6L2t9eqf$0UkNbrusqP4L/94qgOpjMMjaev19klkRT0wt7ZaKO0Y
+!
+redundancy
+bfd-template single-hop BFD_TO_CORE
+ interval min-tx 500 min-rx 500 multiplier 3
+ authentication sha-1 keychain KC_BFD_AUTH
+ echo
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 10.0.0.7 255.255.255.255
+ ipv6 address FD00::7/128
+!
+interface GigabitEthernet0/0
+ ip address 10.4.7.7 255.255.255.0
+ no ip redirects
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FE80::7 link-local
+ no ipv6 redirects
+ bfd template BFD_TO_CORE
+!
+interface GigabitEthernet0/1
+ ip address 10.3.7.7 255.255.255.0
+ no ip redirects
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FE80::7 link-local
+ no ipv6 redirects
+ bfd template BFD_TO_CORE
+!
+interface GigabitEthernet0/2
+ ip address 192.168.7.1 255.255.255.192
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FE80::7 link-local
+ ipv6 address 2001:DB8:ACAD:15::7/64
+!
+interface GigabitEthernet0/3
+ ip address 192.168.7.65 255.255.255.192
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FE80::7 link-local
+ ipv6 address 2001:DB8:ACAD:16::7/64
+!
+interface GigabitEthernet0/4
+ ip address 192.168.7.129 255.255.255.192
+ duplex auto
+ speed auto
+ media-type rj45
+ ipv6 address FE80::7 link-local
+ ipv6 address 2001:DB8:ACAD:17::7/64
+!
+!
+router eigrp SJS
+ !
+ address-family ipv4 unicast autonomous-system 100
+  !
+  af-interface default
+   bfd
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/0
+   summary-address 192.168.7.0 255.255.255.0
+   authentication mode hmac-sha-256 SecretKey123
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/1
+   summary-address 192.168.7.0 255.255.255.0
+   authentication mode hmac-sha-256 SecretKey123
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/2
+   passive-interface
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/3
+   passive-interface
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/4
+   passive-interface
+  exit-af-interface
+  !
+  topology base
+  exit-af-topology
+  network 10.0.0.7 0.0.0.0
+  network 10.3.7.7 0.0.0.0
+  network 10.4.7.7 0.0.0.0
+  network 192.168.7.0
+  eigrp router-id 10.0.0.7
+  eigrp stub connected summary
+ exit-address-family
+ !
+ address-family ipv6 unicast autonomous-system 100
+  !
+  af-interface default
+   bfd
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/2
+   passive-interface
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/3
+   passive-interface
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/4
+   passive-interface
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/0
+   summary-address 2001:DB8:ACAD:14::/62
+   authentication mode hmac-sha-256 SecretKey123
+  exit-af-interface
+  !
+  af-interface GigabitEthernet0/1
+   summary-address 2001:DB8:ACAD:14::/62
+   authentication mode hmac-sha-256 SecretKey123
+  exit-af-interface
+  !
+  topology base
+  exit-af-topology
+  eigrp router-id 10.0.0.7
+  eigrp stub connected summary
+ exit-address-family
+!
+ip forward-protocol nd
+!
+!
+no ip http server
+no ip http secure-server
+!
+ipv6 ioam timestamp
+!
+!
+!
+!
+radius server C16
+ address ipv4 192.168.7.66 auth-port 1812 acct-port 1813
+ timeout 2
+ key sjs123
+!
+!
+control-plane
+!
+banner exec ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+banner incoming ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+banner login ^C
+**************************************************************************
+* IOSv is strictly limited to use for evaluation, demonstration and IOS  *
+* education. IOSv is provided as-is and is not supported by Cisco's      *
+* Technical Advisory Center. Any use or disclosure, in whole or in part, *
+* of the IOSv Software or Documentation to any third party for any       *
+* purposes is expressly prohibited except as otherwise authorized by     *
+* Cisco in writing.                                                      *
+**************************************************************************^C
+!
+line con 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line aux 0
+ exec-timeout 0 0
+ privilege level 15
+ logging synchronous
+line vty 0 4
+ exec-timeout 0 0
+ authorization exec AAA_AUTHZ_RADIUS
+ login authentication AAA_AUTHC_RADIUS
+ transport input ssh
+!
+no scheduler allocate
+!
+end
