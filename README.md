@@ -6,7 +6,9 @@ Every design requirement below has been verified with show output and six failur
 
 Feel free to reach out if you have any questions/comments!
 
-Samuel J. Smith · December, 2026 · CCNP Enterprise · [Credly](https://www.credly.com/users/samueljacobsmith/badges/credly)
+**Samuel J. Smith** · December, 2026 · CCNP Enterprise ([Credly](https://www.credly.com/users/samueljacobsmith/badges/credly))
+
+---
 
 ![Lab topology](ccnp-lab-01-enterprise/topology/topology.jpg)
 
